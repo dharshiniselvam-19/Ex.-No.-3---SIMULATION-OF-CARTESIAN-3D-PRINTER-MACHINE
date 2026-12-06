@@ -50,13 +50,9 @@
 ###   1.	Move the x-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the x-axis assembly.
 ###   2.	Move the y-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the y-axis assembly.
 ###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
-
 ## Output:
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-06 at 9 12 56 PM" src="https://github.com/user-attachments/assets/46efe6e8-92bd-4b65-bd5f-bc304afd16fa" />
-
-
 ### Name: Dharshini S
 ### Register Number: 26010031
-
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.

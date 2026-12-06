@@ -2,12 +2,9 @@
 ### DATE: 06-12-2026
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
-
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/69572917-1257-45d7-bf57-ff48a6e5a711)
-
 ## REQUIREMENTS:
 ### ●	System - Windows 7 or higher, 1 GB RAM.
-
 ## PROCEDURE:
 ### For X-Axis Assembly
 ###   1.	Select X-Axis Assembly from the visible list.
@@ -17,7 +14,6 @@
 ###   5.	Further, when the correct part will be selected then it will get assembled with the previously selected part/parts.
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 <img width="352" height="485" alt="WhatsApp Image 2026-12-03 at 11 05 25 AM" src="https://github.com/user-attachments/assets/705bc4fa-f1b4-499e-baa9-c58a50476976" />
-
 ## For Y-Axis Assembly
 ###   1.	Select Y-Axis Assembly from the visible list.
 ###   2.	All the parts related to Y-Axis will be shown on the screen.
@@ -27,8 +23,6 @@
 ###   6.	If the user follows an incorrect sequence then a pop-up will appear on the screen showing the name of the part to be selected.
 <img width="1920" height="1080" alt="Screenshot (20)" src="https://github.com/user-attachments/assets/10a6e4b7-6b42-44dd-9acf-8ee23a086886" />
 <img width="1920" height="1080" alt="Screenshot (21)" src="https://github.com/user-attachments/assets/baaf13da-899b-4059-bd7a-747d380a5325" />
-
-
 ## For Z-Axis Assembly
 ###   1.	Select Z-Axis Assembly from the visible list.
 ###   2.	All the parts related to Z-Axis will be shown on the screen.
